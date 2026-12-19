@@ -1,7 +1,7 @@
 
 import threading
 
-from common import BUFFERSIZE, ENCODAGE, MYLOCK, CLIENTS, SERVER, ALL, LOGOUT, REASON1, GET_INFO, GET_LIST, HELP_REQUEST
+from src.common import BUFFERSIZE, ENCODAGE, MYLOCK, CLIENTS, SERVER, ALL, LOGOUT, REASON1, GET_INFO, GET_LIST, HELP_REQUEST
 from .utils import analyze_message, share_message, handle_logout, handle_list, handle_help, handle_private, handle_whoami
 
 

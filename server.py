@@ -2,11 +2,11 @@
 import socket
 import sys
 
-from common import SERVER, NOW, HOST, PORT, MYLOCK, CLIENTS, SIMPLE_MESSAGE
+from src.common import SERVER, NOW, HOST, PORT, MYLOCK, CLIENTS, SIMPLE_MESSAGE
 
-from server import safe_send
-from server import ManageClient, AdminCommand
-from server import receive_client
+from src.server import safe_send
+from src.server import ManageClient, AdminCommand
+from src.server import receive_client
 
 def main(mysocket):
     """Main function"""

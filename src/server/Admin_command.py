@@ -5,7 +5,7 @@ import sys
 
 from .utils import display_list, display_help, safe_send, get_info_on, disconnect_a_client, disconnect_all
 from .database_management import save_client
-from common import enter_password, enter_username, CLIENTS, SIMPLE_MESSAGE, SUPER_USER, SERVER, ALL
+from src.common import enter_password, enter_username, CLIENTS, SIMPLE_MESSAGE, SUPER_USER, SERVER, ALL
 
 class AdminCommand(threading.Thread):
 
@@ -51,6 +51,12 @@ class AdminCommand(threading.Thread):
                         msg = input("   Message > ")
 
                         safe_send(SIMPLE_MESSAGE, msg, split_entry[1], SUPER_USER)
+                    
+                    elif split_entry[1] == "*":
+                        msg = input("   Message > ")
+
+                        for client in CLIENTS:
+                            safe_send(SIMPLE_MESSAGE, msg, client, SUPER_USER)
                     
                     else:
                         print("Client not found or already exited")

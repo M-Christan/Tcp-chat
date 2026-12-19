@@ -1,8 +1,8 @@
 
 import sys
 
-from common import enter_username, enter_password
-from common import SERVER, NOW, CONNECT_ACCOUNT, REGISTER, LOGIN
+from src.common import enter_username, enter_password
+from src.common import SERVER, NOW, CONNECT_ACCOUNT, REGISTER, LOGIN
 from .utils import send_request, receive_request
 
 def connect_on_account(mysocket):

@@ -1,7 +1,7 @@
 
 import time
 
-from common import BUFFERSIZE, ENCODAGE, CLIENTS, REQUEST_ERROR, REGISTER, ACCEPTED_REQUEST, CONNECT_ACCOUNT, FAIL_CONNECTION, SERVER, LOGIN, NOW
+from src.common import BUFFERSIZE, ENCODAGE, CLIENTS, REQUEST_ERROR, REGISTER, ACCEPTED_REQUEST, CONNECT_ACCOUNT, FAIL_CONNECTION, SERVER, LOGIN, NOW
 from .database_management import verify_name, save_client, verify_account
 from .utils import analyze_message
 

@@ -3,7 +3,7 @@ import time
 import json
 import threading
 
-with open("common/config.json", "r", encoding="utf8") as file:
+with open("src/common/config.json", "r", encoding="utf8") as file:
     configuration = json.load(file)
 BUFFERSIZE = configuration["BUFFERSIZE"]
 HOST = configuration["HOST"]

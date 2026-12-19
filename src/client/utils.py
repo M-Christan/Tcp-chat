@@ -2,7 +2,7 @@
 import sys
 import enum
 
-from common import ENCODAGE, BUFFERSIZE, ACCEPTED_REQUEST
+from src.common import ENCODAGE, BUFFERSIZE, ACCEPTED_REQUEST
 
 
 def send_request(type, message, target, connection):

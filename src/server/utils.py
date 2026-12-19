@@ -1,6 +1,6 @@
 
-from common import MYLOCK, CLIENTS
-from common import LOGOUT_RESPONSE_REQUEST, SERVER, NOW, SIMPLE_MESSAGE, REASON2
+from src.common import MYLOCK, CLIENTS
+from src.common import LOGOUT_RESPONSE_REQUEST, SERVER, NOW, SIMPLE_MESSAGE, REASON2
 
 def safe_send(type, data, target, sender):
     try:
@@ -115,8 +115,14 @@ def share_message(message, name):
 
 
 def handle_private(message, name):
-    if message[1] not in CLIENTS:
-        safe_send(SIMPLE_MESSAGE, "Client not found or disconnected", name, SERVER)
+    if message[1].upper() == SERVER:
+        msg = "|".join(message[2:])
+        print(f"\r- [{NOW}] {name} send a private message to {message[1]}\n> ", end="")
+        print(f"\r- [{NOW}] {message[0]}({name})->({message[1]}): {msg}\n> ", end="")
+
+    elif message[1] not in CLIENTS:
+        print(f"\r- [{NOW}] {name} want to send a message to private message to a not connected client : {message[1]}\n> ", end="")
+        safe_send(SIMPLE_MESSAGE, f"Client {message[1]} not found or disconnected", name, SERVER)
                 
     else:
         msg = "|".join(message[2:])

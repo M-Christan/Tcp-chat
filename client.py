@@ -2,8 +2,8 @@
 import socket
 import sys
 
-from client import Emission, Reception, connect_on_account, permanent_account, temporary_account
-from common import HOST, PORT
+from src.client import Emission, Reception, connect_on_account, permanent_account, temporary_account
+from src.common import HOST, PORT
 
 
 def start_thread(connection):

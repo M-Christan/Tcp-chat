@@ -10,14 +10,19 @@ This project allows multiple clients to communicate though a TCP server. It was 
 ### Server
 
 - Allows multiple client connections
+
 - Monitors all connected clients
+
 - Provides Administrator commands to manage the connected clients
 
 ### Clients
 
 - Send message to connected clients
+
 - Special commands are included for more information
+
 - Send a private message to a client
+
 - Receive notifications when clients connect or disconnect
 
 ---
@@ -145,12 +150,10 @@ Sometimes the program tell that the port you want to use is already used by anot
 ## Limitations
 
 - Message longer than the buffer size may be received in multiple parts. Increase the `BUFFERSIZE` value in `tcp-chat/common/config.json` if you need to send larger messages.
+
 - Clients and server must be connected to the same local network.
 
-## Future Improvements
-
-- Automatically adjust the buffer size according to the message length.
-- Support connections over the Internet.
+---
 
 ## License
 
