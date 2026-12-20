@@ -1,6 +1,7 @@
 
 import socket
 import sys
+import os
 
 from src.client import Emission, Reception, connect_on_account, permanent_account, temporary_account
 from src.common import HOST, PORT
@@ -32,6 +33,7 @@ def init_connection():
 def main():
     """Main function"""
 
+    os.system("cls" if os.name == "nt" else "clear")
     print("Choose on of these following options")
     print("1) Connect in an exist account")
     print("2) Create an account")

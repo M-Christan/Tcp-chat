@@ -228,7 +228,7 @@ Server sends
 ACK-FIN|SERVER|DISCONNECT
 ```
 
-After that the client can end the connection, and the server delete the client from the list of connected client.
+After that, the client can end the connection, and the server delete the client from the list of connected client.
 
 Therefore, client can be forced to disconnect by the server using the Administrator command
 

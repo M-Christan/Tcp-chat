@@ -74,25 +74,46 @@ tcp-chat/
 |--- LICENSE
 |--- README.md
 |
-|--- client/
-|    |--- __init__.py
-|    |--- class_thread.py
-|    |--- connection.py
-|    |--- utils.py
+|--- one_file/
+|    |--- client.py
+|    |--- server.py
+|    |--- README.md
 |
-|--- server/
-|    |--- __init__.py
-|    |--- Admin_command.py
-|    |--- database_management.py
-|    |--- manage_client.py
-|    |--- receive_clients.py
-|    |--- utils.py
+|--- Screenshot/
+|    |--- server/
+|    |    |--- Screenshot-1.png
+|    |    |--- Screenshot-2.png
+|    |    |--- Screenshot-3.png
+|    |
+|    |--- client/
+|         |--- Screenshot-1.png
+|         |--- Screenshot-2.png
+|         |--- Screenshot-3.png
+|         |--- Screenshot-4.png
+|         |--- Screenshot-5.png
+|         |--- Screenshot-6.png
 |
-|--- common/
-|    |--- __init__.py
-|    |--- constants.py
-|    |--- request.py
-|    |--- utils.py
+|--- src/
+|    |--- client/
+|    |    |--- __init__.py
+|    |    |--- class_thread.py
+|    |    |--- connection.py
+|    |    |--- utils.py
+|    |
+|    |--- server/
+|    |    |--- __init__.py
+|    |    |--- Admin_command.py
+|    |    |--- database_management.py
+|    |    |--- manage_client.py
+|    |    |--- receive_clients.py
+|    |    |--- utils.py
+|    |
+|    |--- common/
+|         |--- __init__.py
+|         |--- constants.py
+|         |--- request.py
+|         |--- utils.py
+|         |--- config.json
 |
 |--- database/
 |    |--- database.db
@@ -129,11 +150,11 @@ Run the client in on another computer or in the same computer if it's a local co
 python client.py
 ```
 
-No additional packages are reuired.
+No additional packages are required.
 
 Please Change the `HOST` and `PORT` constants in the file `tcp-chat/common/config.json` if you want to connect on another IP address or an other port.
 
-Sometimes the program tell that the port you want to use is already used by another program or a copy of this program is already started or not stopped correctly, to resolve this and run the program correctly, change port constant in an other and a right value in the file `tcp-chat/common/config.json`.
+Sometimes the program tell that the port you want to use is already used by another program or a copy of this program is already started or not stopped correctly, to resolve this problem and run the program correctly, change port constant in an other and a right value in the file `tcp-chat/common/config.json`.
 
 ---
 

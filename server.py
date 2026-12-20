@@ -1,6 +1,7 @@
 
 import socket
 import sys
+import os
 
 from src.common import SERVER, NOW, HOST, PORT, MYLOCK, CLIENTS, SIMPLE_MESSAGE
 
@@ -43,6 +44,7 @@ if __name__ == "__main__":
         mysocket = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
 
         mysocket.bind((HOST, PORT))
+        os.system("cls" if os.name == "nt" else "clear")
         print(f"\r- [{NOW}]: Server started")
 
         mysocket.listen()
@@ -54,7 +56,8 @@ if __name__ == "__main__":
     Server = AdminCommand()
     Server.start()
     while True:
-        try:
+        main(mysocket)
+        """try:
             main(mysocket)
         
         except KeyboardInterrupt:
@@ -69,4 +72,4 @@ if __name__ == "__main__":
         except Exception as e:
             print(f"\rAn error occured: {e}")
             mysocket.close()
-            sys.exit()
+            sys.exit()"""
